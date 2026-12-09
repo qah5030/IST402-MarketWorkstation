@@ -34,7 +34,7 @@ The live AI execution clock differs from historical execution: it uses the most 
 
 ## AI service boundaries
 
-Text, decision JSON and vision use OpenRouter's chat completions API with the configured model. Decision context contains recent bars, SMA values and crossover, feed age/status, and the simulated account/order history. The strict schema accepts only action buy/sell/hold and an explanation. Extra fields, invalid types/actions, malformed JSON, outages and stale context fail closed. A matching completed crossover, unchanged time/revision, freshness and an unprocessed candle are necessary before a simulated action. A valid hold or disagreement is logged as skipped. No natural-language output can call an order endpoint.
+Text, decision JSON and vision use OpenRouter's chat completions API with the configured model. Decision context contains recent bars, SMA values and crossover, feed age/status, and the simulated account/order history. The strict schema accepts only action buy/sell/hold and an explanation. Extra fields, invalid types/actions, malformed JSON, outages and stale context fail closed. A matching completed crossover, unchanged completed context, freshness and an unprocessed candle are necessary before a simulated action. A valid hold or disagreement is logged as skipped. No natural-language output can call an order endpoint.
 
 Chat receives the live workstation context, including if the user is viewing DEMO; that distinction is stated in the interface. Vision receives the actual visible chart PNG and a question, with image size capped. Vision does not authorize trading. Model output is advisory and may be wrong.
 

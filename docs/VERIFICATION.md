@@ -4,7 +4,7 @@ Verified locally on December 8, 2026. Raw terminal results and browser request l
 
 | Check | Result | Scope |
 | --- | --- | --- |
-| Backend tests | 22 passed | Observation identity/duplicates, same-time and late revisions, volume deltas, reopening SQLite, duplicate write-lock release, pandas SMA/crossover reference, batch versus prefix, incomplete bars, accounting, no look-ahead, schema rejection, provider absence, idempotency and replay receipt clock. Model-action tests are mocked. |
+| Backend tests | 23 passed | Observation identity/duplicates, same-time and late revisions, volume deltas, reopening SQLite, duplicate write-lock release, pandas SMA/crossover reference, batch versus prefix, incomplete bars, accounting, no look-ahead, schema rejection, older-context revision during a model call, provider absence, idempotency and replay receipt clock. Model-action tests are mocked. |
 | Frontend build | Passed | Vue/Vite production compilation. |
 | Browser tests | 3 passed | Fixture/backtest/replay, visible feed disconnect/reconnect, missing audio key failure. No fake provider success. |
 | Yahoo live streaming | Observed | Real BTC-USD observations reached SQLite and the browser WebSocket chart. Source and receipt timestamps retained. Part 4.1 recording shows the path and unavailable-feed test. |

@@ -74,3 +74,15 @@ def test_recorded_replay_respects_receipt_time(client):
     second=client.get('/api/replay?cursor=2').json()
     assert first['bars'][0]['high']==100 and first['bars'][0]['complete']==0
     assert second['bars'][0]['high']==110
+
+def test_older_completed_revision_during_model_call_skips(client,monkeypatch):
+    setup_context(monkeypatch)
+    snapshot=module.context()
+    async def fake(*args):
+        # A late correction to an older candle affects the signal context even
+        # if the final signal candle's own revision counter is unchanged.
+        snapshot['bars'][-2]['revision']+=1
+        return '{"action":"buy","explanation":"old context"}'
+    monkeypatch.setattr(module,'ask',fake)
+    assert client.post('/api/decision?execute=true').json()['order'] is None
+    assert module.account.quantity==0

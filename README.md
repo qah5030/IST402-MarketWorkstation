@@ -24,7 +24,7 @@ npm --prefix frontend run dev
 
 Open http://127.0.0.1:5174. SQLite initializes automatically at `backend/data/market.sqlite`. No credentials are needed for Yahoo, the synthetic fixture, replay or backtests. The system uses a verified CA bundle from certifi for Yahoo TLS; it does not disable certificate checks.
 
-Set `OPENROUTER_API_KEY` and a vision-capable `MODEL_ID` (the verified free model was `nvidia/nemotron-3.5-super-vl:free`) in the ignored `.env` for text, decisions and vision. Alternatively set `OPENAI_API_KEY` for those capabilities. Real-time audio specifically requires `OPENAI_API_KEY` and `AUDIO_MODEL`; connecting it sends microphone audio to OpenAI. Keys stay on the backend. Do not commit `.env` or database files.
+Set `OPENROUTER_API_KEY` and a vision-capable `MODEL_ID` (the verified free model was `nvidia/nemotron-3.5-super-vl:free`) in the ignored `.env` for text, decisions and vision. Alternatively set `OPENAI_API_KEY` and set `MODEL_ID` to an OpenAI model identifier for those capabilities. Real-time audio specifically requires `OPENAI_API_KEY` and `AUDIO_MODEL`; connecting it sends microphone audio to OpenAI. Keys stay on the backend. Do not commit `.env` or database files.
 
 ## Exercise the workstation
 

@@ -20,6 +20,6 @@ These entries summarize the development session rather than exporting the chat. 
 
 In `backend/core.py`, `backtest` executes a previously pending signal before evaluating the current candle's signal. That ordering is deliberate: the current candle's close is not available at its opening price. Changing that order would introduce look-ahead bias.
 
-In `backend/app.py`, `decision` parses strict JSON, compares the response with the last completed signal and rechecks the candle time/revision after the provider call. This matters because prices and revisions can arrive while awaiting a model. The checked response can still be skipped; a generated explanation is not execution authority.
+In `backend/app.py`, `decision` parses strict JSON, compares the response with the last completed signal and rechecks the completed context time/revisions and derived signals after the provider call. This matters because prices and revisions can arrive while awaiting a model. The checked response can still be skipped; a generated explanation is not execution authority.
 
 See [verification](VERIFICATION.md) for result counts, clean-checkout status and evidence limitations.

@@ -37,7 +37,7 @@ for(const part of (process.env.PART?[process.env.PART]:['4.1','4.2','4.3'])){
   await click('Ask copilot ↗');await page.getByRole('button',{name:'Ask copilot ↗',exact:true}).waitFor({state:'visible'});await page.waitForFunction(()=>!document.querySelector('textarea')?.nextElementSibling?.querySelector('button')?.disabled,{timeout:35000});
   await page.waitForTimeout(2500);
   await click('Inspect AI decision');await page.waitForFunction(()=>![...document.querySelectorAll('button')].find(x=>x.textContent==='Inspect AI decision')?.disabled,{timeout:35000});
-  await click('Start automatic bot');await page.waitForTimeout(6500);await click('Stop automatic bot');
+  await click('Start automatic bot');await page.waitForTimeout(6500);await page.getByText('Last automatic decision',{exact:true}).click();await page.locator('.assistant details pre').evaluate(el=>{el.scrollTop=el.scrollHeight;});await caption('Automatic bot result: inspect the checked decision, skipped action and resulting simulated account.');await page.waitForTimeout(3000);await click('Stop automatic bot');
   await caption('Checked decisions: only buy, sell or hold plus explanation; freshness, crossover agreement, candle revision and idempotency gate every fill.');await page.waitForTimeout(3000);
   await page.getByRole('textbox',{name:'Ask the workstation'}).fill('Describe only the chart image visible here, including the moving averages. Keep it brief.');
   await click('Interpret chart image');await page.waitForFunction(()=>![...document.querySelectorAll('button')].find(x=>x.textContent==='Interpret chart image')?.disabled,{timeout:35000});await page.waitForTimeout(2500);
