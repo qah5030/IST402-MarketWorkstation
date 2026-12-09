@@ -3,7 +3,7 @@
     "url": "/api/chat",
     "status": 200,
     "body": {
-      "reply": "The live Yahoo Finance feed for BTC-USD is active and not stale, with data received approximately 2.7 seconds ago. The latest complete bar signal is \"hold,\" while the simulated account remains at its initial state with $10,000 in cash, zero holdings, and no orders.The live Yahoo Finance feed for BTC-USD is active and not stale, with data received approximately 2.7 seconds ago. The latest complete bar signal is \"hold,\" while the simulated account remains at its initial state with $10,000 in cash, zero holdings, and no orders.",
+      "reply": "The live Yahoo Finance feed for BTC-USD is active and not stale, with data received approximately 4.75 seconds ago. The latest complete bar signal is \"hold,\" while the simulated account remains at its initial state with $10,000 in cash, zero positions, and no orders.The live Yahoo Finance feed for BTC-USD is active and not stale, with data received approximately 4.75 seconds ago. The latest complete bar signal is \"hold,\" while the simulated account remains at its initial state with $10,000 in cash, zero positions, and no orders.",
       "live_provider": true
     }
   },
@@ -13,7 +13,7 @@
     "body": {
       "decision": {
         "action": "hold",
-        "explanation": "No completed SMA crossover is present in the latest bar. The most recent complete bar shows fast SMA below slow SMA with a hold signal, and the final bar is incomplete/provisional, so no trade is triggered."
+        "explanation": "No completed SMA crossover is present. The most recent complete bar shows fast SMA below slow SMA with a hold signal, and the latest bar is incomplete/provisional."
       },
       "signal": "hold",
       "order": null,
@@ -36,15 +36,6 @@
     "status": 200,
     "body": {
       "enabled": true,
-      "last_bar": null,
-      "last_result": null
-    }
-  },
-  {
-    "url": "/api/bot/stop",
-    "status": 200,
-    "body": {
-      "enabled": false,
       "last_bar": 1796787060,
       "last_result": {
         "decision": {
@@ -69,10 +60,38 @@
     }
   },
   {
+    "url": "/api/bot/stop",
+    "status": 200,
+    "body": {
+      "enabled": false,
+      "last_bar": 1796787300,
+      "last_result": {
+        "decision": {
+          "action": "hold",
+          "explanation": "The most recent complete bar (1796787300) shows a hold signal, and the final bar (1796787360) is incomplete/provisional. No completed SMA crossover is confirmed."
+        },
+        "signal": "hold",
+        "order": null,
+        "reason": "Skipped: hold, crossover mismatch, changed candle, stale feed, or previously processed candle",
+        "live_provider": true,
+        "account": {
+          "initial": 10000,
+          "cash": 10000,
+          "quantity": 0,
+          "cost": 0,
+          "realized": 0,
+          "unrealized": 0,
+          "equity": 10000,
+          "orders": []
+        }
+      }
+    }
+  },
+  {
     "url": "/api/vision",
     "status": 200,
     "body": {
-      "reply": "The chart shows a candlestick price series with two moving average lines (one yellow, one blue) overlaid. Price action trends upward to a peak near 02:00, then declines sharply, followed by a period of consolidation and a final drop toward the right edge. Volume bars appear at the bottom. Current price labels on the right are 46984.04, 46895.07, and 46862.30.",
+      "reply": "The chart displays a candlestick price series with two moving average lines: a yellow line and a blue line. The price trends upward to a peak around 02:00, then declines sharply, followed by a period of consolidation and a final drop. Volume bars are visible at the bottom. Current price labels on the right show 46959.90, 46957.99, and 46922.90, with a volume of 23.64M.",
       "live_provider": true,
       "image_sent": true
     }

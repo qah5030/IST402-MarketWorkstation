@@ -1,0 +1,13 @@
+
+> signal-desk@1.0.0 build
+> vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 16 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.37 kB │ gzip:  0.28 kB
+dist/assets/index-ENHpH3i1.css    6.25 kB │ gzip:  2.14 kB
+dist/assets/index-D-oPBwMX.js   260.12 kB │ gzip: 89.42 kB
+✓ built in 704ms
