@@ -1,0 +1,3599 @@
+[
+  {
+    "url": "/api/observations",
+    "status": 200,
+    "body": {
+      "count": 96,
+      "recent": [
+        {
+          "id": "78d82ffc1b3f03aef851f35018a8a8ee936db72c0272934cb508e45a01806048",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786963,
+          "received_time": 1796786966.074446,
+          "price": 46829.01,
+          "day_volume": 26159828992
+        },
+        {
+          "id": "be863abb55247781598d6271cbfe710afe07bc7ddef23ed92e72dfe51355c0e8",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786958,
+          "received_time": 1796786960.0455208,
+          "price": 46830.68,
+          "day_volume": 26159828992
+        },
+        {
+          "id": "f585cdcbabfc23d83fd9025f4f491c5a0be8973cbfeee9730f2e508ea68c4ae3",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786953,
+          "received_time": 1796786955.018324,
+          "price": 46847.42,
+          "day_volume": 26159828992
+        },
+        {
+          "id": "3fb2bf64a914be520530bf95a6a6b9446f80a509ae24323479ab329d5b566625",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786948,
+          "received_time": 1796786950.011782,
+          "price": 46837.06,
+          "day_volume": 26159828992
+        },
+        {
+          "id": "a4ac130151a03cd4fd7b3e905df82f6e59dced7fb37dd07ec569cc110ae0eba7",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786943,
+          "received_time": 1796786945.080977,
+          "price": 46850.47,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "d8dec12163e86f33bf7ce500e8e882a925db9622b0063b9229c18a801f57fb65",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786938,
+          "received_time": 1796786940.094883,
+          "price": 46857.22,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "59b45c2a671aecc94f40abecd60da339f6bcab88e9c99a84fa77b68100a9db3b",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786933,
+          "received_time": 1796786936.056427,
+          "price": 46852.35,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "e07394227da96b6a2c78b3fa1df370145e827d8ad5425ba99af760af3ee86086",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786928,
+          "received_time": 1796786930.998431,
+          "price": 46860.59,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "d4d43a2298a6c308e912e5dd58dbdc261c098c69bf586256c93a9e12e5985182",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786923,
+          "received_time": 1796786926.074622,
+          "price": 46833.04,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "7b9909ece8c1432a1b8297981ee92720907d8978304ee2a033abb19c81fb7152",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786918,
+          "received_time": 1796786921.174685,
+          "price": 46832.06,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "5e8430863f2f5b81e594a860a006845238ce282a5c4a473ea7bcd6df80b1ba94",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786913,
+          "received_time": 1796786916.0329149,
+          "price": 46833.29,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "63b5fe654334b0e593b2f5c8e6fdbf961ad6a3060f886932ee44ef36d359d7de",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786908,
+          "received_time": 1796786911.5098722,
+          "price": 46834.54,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "77a3d7b010b304cb4fad63bdbe0c17c0aaef29e65989f8a3d0b19f016f99cc2c",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786903,
+          "received_time": 1796786905.0240278,
+          "price": 46836.83,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "ef6bced3371d42f9bc3ee4ba82dec34ff30a477469b35398aec30f6a4c0fb706",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786898,
+          "received_time": 1796786901.093652,
+          "price": 46830.24,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "1d630ee50a4180876f6b24fed4755392fdd34cad101e29adbc314e7806f4d921",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786893,
+          "received_time": 1796786895.006815,
+          "price": 46832.51,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "4eb097fd0372a812b74e522804e22fa1a5a99088629d997c310f1f1c899e05f6",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786888,
+          "received_time": 1796786891.0945148,
+          "price": 46851.08,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "c5f4fb81a58b4232041fb1cc3a26f231f404b81a8cd2d4a8ba0d2cca63e1cf27",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786883,
+          "received_time": 1796786885.027165,
+          "price": 46838.89,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "dea23b08d54ed5d28e1091762a357a5a5759a4cceeca5d4ef73f3d672db11ece",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786878,
+          "received_time": 1796786880.055042,
+          "price": 46839.95,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "c53682fa1389126e2fe6fc9c0e2d69921a3052eb859bfb1f6722edf6479d448e",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786873,
+          "received_time": 1796786875.041346,
+          "price": 46840.18,
+          "day_volume": 26217793536
+        },
+        {
+          "id": "bc78450b13925e2189f81c811580d4374ac12a898073c0aa0250449647d03e1e",
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "source_time": 1796786868,
+          "received_time": 1796786869.997935,
+          "price": 46819.05,
+          "day_volume": 26217793536
+        }
+      ]
+    }
+  },
+  {
+    "url": "/api/feed/pause",
+    "status": 200,
+    "body": {
+      "status": "unavailable (test disconnect)",
+      "source": "Yahoo Finance",
+      "symbol": "BTC-USD",
+      "last_received": 1796786971.148292,
+      "last_source": 1796786969,
+      "error": "Intentionally paused by user"
+    }
+  },
+  {
+    "url": "/api/feed/resume",
+    "status": 200,
+    "body": {
+      "status": "unavailable (test disconnect)",
+      "source": "Yahoo Finance",
+      "symbol": "BTC-USD",
+      "last_received": 1796786971.148292,
+      "last_source": 1796786969,
+      "error": "Intentionally paused by user"
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47066.96,
+          "low": 47062.3,
+          "close": 47062.3,
+          "volume": 72015872,
+          "complete": 0,
+          "revision": 2,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 4.3640971183776855,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 21,
+        "clock": 1796786588.939737,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47066.96,
+          "low": 47050.97,
+          "close": 47050.97,
+          "volume": 72015872,
+          "complete": 0,
+          "revision": 3,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 4.512304067611694,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 22,
+        "clock": 1796786594.922951,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47067.98,
+          "low": 47050.97,
+          "close": 47067.98,
+          "volume": 72015872,
+          "complete": 0,
+          "revision": 4,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 4.663466930389404,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 23,
+        "clock": 1796786598.9401758,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 47050.97,
+          "close": 47074.09,
+          "volume": 72015872,
+          "complete": 0,
+          "revision": 5,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 4.815770864486694,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 24,
+        "clock": 1796786604.14676,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 47050.97,
+          "close": 47068.47,
+          "volume": 72015872,
+          "complete": 0,
+          "revision": 6,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 4.963608026504517,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 25,
+        "clock": 1796786608.945647,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 47050.97,
+          "close": 47069.94,
+          "volume": 72015872,
+          "complete": 0,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 5.120733976364136,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 26,
+        "clock": 1796786613.935542,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 47050.97,
+          "close": 47061.68,
+          "volume": 72015872,
+          "complete": 0,
+          "revision": 8,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 5.27020001411438,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 27,
+        "clock": 1796786618.954358,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 47024.33,
+          "close": 47024.33,
+          "volume": 72015872,
+          "complete": 0,
+          "revision": 9,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 5.437467813491821,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 28,
+        "clock": 1796786623.97215,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46996.96,
+          "close": 46996.96,
+          "volume": 72015872,
+          "complete": 0,
+          "revision": 10,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 5.5944130420684814,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 29,
+        "clock": 1796786628.944038,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46995.01,
+          "close": 46995.01,
+          "volume": 72015872,
+          "complete": 0,
+          "revision": 11,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 5.7172181606292725,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 30,
+        "clock": 1796786633.956827,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 0,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 5.889150857925415,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 31,
+        "clock": 1796786639.054726,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46972.35,
+          "low": 46972.35,
+          "close": 46972.35,
+          "volume": 0,
+          "complete": 0,
+          "revision": 1,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 6.11104416847229,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 32,
+        "clock": 1796786643.970048,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46972.35,
+          "low": 46949.46,
+          "close": 46949.46,
+          "volume": 0,
+          "complete": 0,
+          "revision": 2,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 6.167375087738037,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 33,
+        "clock": 1796786648.990317,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46972.35,
+          "low": 46945.01,
+          "close": 46945.01,
+          "volume": 0,
+          "complete": 0,
+          "revision": 3,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 6.315554141998291,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 34,
+        "clock": 1796786653.969965,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46972.35,
+          "low": 46945.01,
+          "close": 46950.65,
+          "volume": 0,
+          "complete": 0,
+          "revision": 4,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 6.470044851303101,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 35,
+        "clock": 1796786659.016141,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46972.35,
+          "low": 46945.01,
+          "close": 46967.42,
+          "volume": 0,
+          "complete": 0,
+          "revision": 5,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 6.617845058441162,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 36,
+        "clock": 1796786664.985405,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46972.94,
+          "low": 46945.01,
+          "close": 46972.94,
+          "volume": 0,
+          "complete": 0,
+          "revision": 6,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 6.76605486869812,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 37,
+        "clock": 1796786669.031301,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46974.49,
+          "volume": 0,
+          "complete": 0,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 6.915004014968872,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 38,
+        "clock": 1796786675.0732632,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46947.06,
+          "volume": 0,
+          "complete": 0,
+          "revision": 8,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786981.0991008,
+        "last_source": 1796786979,
+        "error": null,
+        "age_seconds": 7.0689311027526855,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 39,
+        "clock": 1796786680.004837,
+        "total": 98
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46960.65,
+          "volume": 0,
+          "complete": 0,
+          "revision": 9,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 2.2169101238250732,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 40,
+        "clock": 1796786683.98689,
+        "total": 99
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46962.41,
+          "volume": 0,
+          "complete": 0,
+          "revision": 10,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 2.3688907623291016,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 41,
+        "clock": 1796786688.9555788,
+        "total": 99
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46960.57,
+          "volume": 0,
+          "complete": 0,
+          "revision": 11,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 2.520382881164551,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 42,
+        "clock": 1796786694.9490619,
+        "total": 99
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46956.31,
+          "volume": 0,
+          "complete": 0,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 2.6642391681671143,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 43,
+        "clock": 1796786698.950851,
+        "total": 99
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46956.31,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786700,
+          "open": 46951.35,
+          "high": 46951.35,
+          "low": 46951.35,
+          "close": 46951.35,
+          "volume": 0,
+          "complete": 0,
+          "revision": 1,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 2.8144330978393555,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 44,
+        "clock": 1796786704.9461172,
+        "total": 99
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46956.31,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786700,
+          "open": 46951.35,
+          "high": 46957.93,
+          "low": 46951.35,
+          "close": 46957.93,
+          "volume": 0,
+          "complete": 0,
+          "revision": 2,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 2.9662981033325195,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 45,
+        "clock": 1796786708.9560819,
+        "total": 99
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46956.31,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786700,
+          "open": 46951.35,
+          "high": 46957.99,
+          "low": 46951.35,
+          "close": 46957.99,
+          "volume": 0,
+          "complete": 0,
+          "revision": 3,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 3.1132941246032715,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 46,
+        "clock": 1796786714.950135,
+        "total": 99
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46956.31,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786700,
+          "open": 46951.35,
+          "high": 46957.99,
+          "low": 46932.65,
+          "close": 46932.65,
+          "volume": 0,
+          "complete": 0,
+          "revision": 4,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 3.264106035232544,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 47,
+        "clock": 1796786720.070304,
+        "total": 99
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46956.31,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786700,
+          "open": 46951.35,
+          "high": 46957.99,
+          "low": 46932.65,
+          "close": 46935.35,
+          "volume": 0,
+          "complete": 0,
+          "revision": 5,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 3.414116144180298,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 48,
+        "clock": 1796786725.025864,
+        "total": 99
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46956.31,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786700,
+          "open": 46951.35,
+          "high": 46957.99,
+          "low": 46929.56,
+          "close": 46929.56,
+          "volume": 0,
+          "complete": 0,
+          "revision": 6,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 3.5666439533233643,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 49,
+        "clock": 1796786730.0072808,
+        "total": 99
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46956.31,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786700,
+          "open": 46951.35,
+          "high": 46957.99,
+          "low": 46925.28,
+          "close": 46925.28,
+          "volume": 0,
+          "complete": 0,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 3.7136390209198,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 50,
+        "clock": 1796786734.973,
+        "total": 99
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46956.31,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786700,
+          "open": 46951.35,
+          "high": 46957.99,
+          "low": 46907.99,
+          "close": 46907.99,
+          "volume": 0,
+          "complete": 0,
+          "revision": 8,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 3.864206075668335,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 51,
+        "clock": 1796786740.009255,
+        "total": 99
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46956.31,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786700,
+          "open": 46951.35,
+          "high": 46957.99,
+          "low": 46906.41,
+          "close": 46906.41,
+          "volume": 0,
+          "complete": 0,
+          "revision": 9,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 4.013750076293945,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 52,
+        "clock": 1796786743.967328,
+        "total": 99
+      }
+    }
+  },
+  {
+    "url": "/api/replay",
+    "status": 200,
+    "body": {
+      "bars": [
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786460,
+          "open": 47057.62,
+          "high": 47071.86,
+          "low": 47057.62,
+          "close": 47069.01,
+          "volume": 0,
+          "complete": 1,
+          "revision": 7,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786520,
+          "open": 47070.26,
+          "high": 47079.8,
+          "low": 47054.71,
+          "close": 47068.16,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786580,
+          "open": 47066.96,
+          "high": 47074.09,
+          "low": 46983.74,
+          "close": 46983.74,
+          "volume": 72015872,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786640,
+          "open": 46972.35,
+          "high": 46974.49,
+          "low": 46945.01,
+          "close": 46956.31,
+          "volume": 0,
+          "complete": 1,
+          "revision": 12,
+          "fast": null,
+          "slow": null,
+          "signal": "hold"
+        },
+        {
+          "symbol": "BTC-USD",
+          "source": "Yahoo Finance",
+          "time": 1796786700,
+          "open": 46951.35,
+          "high": 46957.99,
+          "low": 46882.39,
+          "close": 46882.39,
+          "volume": 0,
+          "complete": 0,
+          "revision": 10,
+          "fast": null,
+          "slow": null,
+          "signal": "provisional"
+        }
+      ],
+      "feed": {
+        "status": "receiving",
+        "source": "Yahoo Finance",
+        "symbol": "BTC-USD",
+        "last_received": 1796786986.074925,
+        "last_source": 1796786984,
+        "error": null,
+        "age_seconds": 4.166805982589722,
+        "stale": false
+      },
+      "mode": "recorded observation replay",
+      "account": {
+        "initial": 10000,
+        "cash": 10000,
+        "quantity": 0,
+        "cost": 0,
+        "realized": 0,
+        "unrealized": 0,
+        "equity": 10000,
+        "orders": []
+      },
+      "bot": {
+        "enabled": false,
+        "last_bar": null,
+        "last_result": null
+      },
+      "provider": {
+        "text": true,
+        "audio": false
+      },
+      "replay": {
+        "observations": 53,
+        "clock": 1796786749.972967,
+        "total": 99
+      }
+    }
+  }
+]

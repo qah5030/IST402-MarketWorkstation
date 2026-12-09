@@ -1,0 +1,3 @@
+# Project instructions
+
+Use Vue, FastAPI and SQLite on localhost. All trading is simulated; do not connect brokers or place real orders. Keep API keys in ignored backend/.env and redact logs. Preserve raw source/receipt timestamps and content identity. Revisions must retain raw audit evidence; duplicate messages must not duplicate volume. Completed candles alone drive SMA signals. Never claim fixture, mock, or browser wiring tests prove a live service works. Update docs and AI-USE.md when behavior changes. Run pytest, production build, and relevant browser checks before submitting. Keep each report in its matching submissions/part-4.x folder; Canvas receives report.md only. Never fabricate a video link, commit, provider success or student presentation.

@@ -1,0 +1,24 @@
+{
+  "enabled": false,
+  "last_bar": 1796787060,
+  "last_result": {
+    "decision": {
+      "action": "hold",
+      "explanation": "No completed SMA crossover is present in the latest bar; the most recent signal is hold."
+    },
+    "signal": "hold",
+    "order": null,
+    "reason": "Skipped: hold, crossover mismatch, changed candle, stale feed, or previously processed candle",
+    "live_provider": true,
+    "account": {
+      "initial": 10000,
+      "cash": 10000,
+      "quantity": 0,
+      "cost": 0,
+      "realized": 0,
+      "unrealized": 0.0,
+      "equity": 10000.0,
+      "orders": []
+    }
+  }
+}

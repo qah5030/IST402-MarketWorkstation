@@ -1,0 +1,8 @@
+
+Running 3 tests using 1 worker
+
+  ✓  1 tests/workstation.spec.js:2:1 › fixture backtest shows signals, performance and fills (444ms)
+  ✓  2 tests/workstation.spec.js:13:1 › feed interruption and recovery is visible (2.4s)
+  ✓  3 tests/workstation.spec.js:19:1 › missing audio provider fails without claiming a live session (245ms)
+
+  3 passed (3.7s)
