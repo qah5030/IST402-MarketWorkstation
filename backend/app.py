@@ -14,6 +14,7 @@ from fastapi import FastAPI, HTTPException, WebSocket, WebSocketDisconnect, Requ
 from fastapi.responses import Response
 from pydantic import BaseModel, Field, ConfigDict
 from .core import Store, Account, indicators, backtest, fixture
+from .gemini_audio import audio_config, relay, gemini_key
 
 load_dotenv(Path(__file__).with_name('.env'))
 store=Store(os.getenv('DATABASE_PATH',str(Path(__file__).parent/'data/market.sqlite')))
@@ -99,7 +100,7 @@ def state(mode='live',limit=None):
     return {'bars':enriched,'feed':{**feed,'age_seconds':age,'stale':age is None or age>90},
             'mode':mode,'account':account.snapshot(price),'bot':bot,
             'provider':{'text':bool(os.getenv('OPENROUTER_API_KEY') or os.getenv('OPENAI_API_KEY')),
-                        'audio':bool(os.getenv('OPENAI_API_KEY'))}}
+                        'audio':bool(gemini_key() or os.getenv('OPENAI_API_KEY'))}}
 
 @app.get('/api/state')
 def get_state(mode:str='live'): return state(mode)
@@ -275,3 +276,10 @@ async def audio_session():
                     'instructions':'Discuss only this simulated workstation. State when data is stale. You cannot place trades. Context snapshot: '+json.dumps(context())}})
             r.raise_for_status(); return r.json()
     except Exception as exc: raise HTTPException(503,'Live audio session failed: '+type(exc).__name__)
+
+@app.get('/api/audio/config')
+def get_audio_config(): return audio_config()
+
+@app.websocket('/ws/audio/gemini')
+async def gemini_audio_socket(ws:WebSocket):
+    await relay(ws,context)

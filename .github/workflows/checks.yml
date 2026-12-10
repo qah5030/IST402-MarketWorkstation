@@ -17,7 +17,7 @@ jobs:
           cache-dependency-path: frontend/package-lock.json
       - run: pip install -r backend/requirements.txt
       - run: python -m pytest tests -q
-      - run: npm ci && npm run build && npx playwright install --with-deps chromium
+      - run: npm ci && npm run build && npm run test:audio && npx playwright install --with-deps chromium
         working-directory: frontend
       - run: |
           python -m uvicorn backend.app:app --host 127.0.0.1 --port 8004 > /tmp/backend.log 2>&1 &

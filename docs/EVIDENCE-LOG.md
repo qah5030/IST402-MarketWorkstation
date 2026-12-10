@@ -23,3 +23,11 @@ In `backend/core.py`, `backtest` executes a previously pending signal before eva
 In `backend/app.py`, `decision` parses strict JSON, compares the response with the last completed signal and rechecks the completed context time/revisions and derived signals after the provider call. This matters because prices and revisions can arrive while awaiting a model. The checked response can still be skipped; a generated explanation is not execution authority.
 
 See [verification](VERIFICATION.md) for result counts, clean-checkout status and evidence limitations.
+
+## Gemini audio revision — December 10, 2026
+
+The user requested a free demonstration route. Official Google pricing listed a Gemini Live free tier. The application now defaults to Gemini, relays microphone PCM through FastAPI with header-based server authentication, plays provider PCM, shows transcripts, and supports interruption/cleanup. It does not change cloud billing or fall back to paid OpenAI automatically. OpenAI remains an explicit optional selection.
+
+Backend tests passed 33 cases. Browser checks passed 6 cases, including no paid fallback, missing key, exhausted OpenAI credits, and a mocked bidirectional Gemini audio/transcript flow. PCM/worklet checks passed 3 cases and the production build passed. The headless browser's hardware audio clock was unreliable, so capture-worklet batching was tested independently and capture chunks were injected explicitly for the browser transport check; this is not presented as live microphone/provider evidence. A timed-out feed check had left the feed paused; the test now initializes and restores feed state, and the full rerun passed.
+
+A Gemini key was not configured. Google AI Studio opened at its sign-in page, requiring the user's authentication and key creation before a live test. No successful live Gemini audio conversation, updated Part 4.3 demonstration, or completed audio rubric item is claimed yet. Existing milestone reports remain pinned to their original assessed commit until the new live integration is verified and recorded.

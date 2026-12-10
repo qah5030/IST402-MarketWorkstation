@@ -11,3 +11,7 @@ OpenAI's real-time API is the implemented audio integration, using a server-crea
 The writing-style skill was consulted. Its search returned an unrelated academic email; no suitable assignment-report writing reference was selected. Reports use direct language and observed facts. They must not be described as the student's unaided writing.
 
 No AI-generated financial result was substituted for calculated results. The synthetic fixture is explicitly labeled; mocked model tests are independent of live-provider observations. The evidence log includes failures and revised approaches. No humanizer or AI detector was used for this assignment.
+
+## December 10 update: Gemini audio alternative
+
+After the OpenAI credential endpoint accepted a key, the actual audio SDP exchange returned HTTP 429 with `credit_balance_exhausted`. A credential response was not treated as a successful audio session. Codex added an inline error message and a Gemini Live alternative after checking Google's current free-tier pricing and protocol documentation. Gemini receives audio plus a workstation snapshot through a server-side WebSocket relay. Model configuration is `gemini-3.8-live`; this is not a claim that a live call succeeded. Automated checks use labeled mocked services and a synthetic microphone. No real user microphone audio was captured by the agent. The user's key and live two-way speech verification are still needed.

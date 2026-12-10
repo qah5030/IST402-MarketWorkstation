@@ -1,1 +1,20 @@
-{"name":"signal-desk","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite --host 127.0.0.1 --port 5174","build":"vite build"},"dependencies":{"vue":"^3.5.0","lightweight-charts":"^5.0.0"},"devDependencies":{"vite":"^6.0.0","@vitejs/plugin-vue":"^5.2.0","@playwright/test":"^1.50.0"}}
+{
+  "name": "signal-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174",
+    "build": "vite build",
+    "test:audio": "node --test scripts/pcm.test.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.0",
+    "lightweight-charts": "^5.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "@vitejs/plugin-vue": "^5.2.0",
+    "@playwright/test": "^1.50.0"
+  }
+}
