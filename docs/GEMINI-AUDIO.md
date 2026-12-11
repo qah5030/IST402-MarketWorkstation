@@ -21,7 +21,7 @@ Gemini responses provide PCM audio, transcriptions and interruption notification
 - Browser checks distinguish optional OpenAI errors from default Gemini errors, prove no automatic paid fallback, and exercise mocked capture chunks through the PCM transport with mocked provider audio/transcript output.
 - PCM checks verify signed little-endian encoding, clipping, resampling of a known waveform, and exact capture-worklet batching. The headless browser did not provide a reliable real-time audio render clock, so capture processing and transport wiring were tested separately rather than claiming a successful hardware microphone capture.
 - The build passes. These checks are not evidence of a successful live Gemini service call or a real user's two-way spoken conversation.
-- A Gemini API key is still required for live-provider verification. The Part 4.3 report and video will need updating after that test succeeds.
+- A Gemini key is now configured locally. A real Gemini Live session successfully transcribed locally synthesized speech and returned spoken PCM audio plus an account-grounded transcript. This verifies actual provider input/output through the backend relay, not a physical browser microphone or speaker. The user still needs to confirm the browser conversation and record it before the Part 4.3 report/video is refreshed.
 
 ## References
 
@@ -30,3 +30,7 @@ Gemini responses provide PCM audio, transcriptions and interruption notification
 - Continuous PCM audio: https://aistudio.google.com/docs/live-api
 
 Latest local checks: **33 backend tests, 6 browser checks, 3 PCM/worklet checks, and production build passed**. The feed browser test now restores a running feed before testing and reconnects in cleanup, so an interrupted earlier run cannot leave the next run starting in a paused state. These results do not change the pending live-provider verification status.
+
+## Live-provider result — December 10, 2026
+
+The synthetic question was “What is my simulated account balance? Please answer briefly.” Gemini transcribed it correctly and returned 371,522 bytes of audio, an assistant transcript reporting $10,000 cash/equity, and turn completion. No personal microphone audio or API key was saved in the evidence. See [live check](evidence/gemini-live-audio-check.json).

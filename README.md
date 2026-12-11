@@ -2,7 +2,7 @@
 
 A local Vue/FastAPI/SQLite workstation for BTC-USD, with Yahoo streaming observations, candlesticks and volume, SMA 5/20, simulated accounting and backtesting, checked AI decisions, grounded chat, chart vision, and Gemini Live WebSocket audio with an optional OpenAI WebRTC route.
 
-**All trading is simulated. Gemini Live is the default audio provider. Its live-provider verification is pending a Gemini key; OpenAI rejected audio calls because its API account had no remaining credits.** Synthetic fixtures and mocked tests are labeled separately from live observations.
+**All trading is simulated. Gemini Live is the default audio provider. Gemini Live input/output has been verified through the backend using synthesized speech. A physical browser microphone/speaker test and updated Part 4.3 recording remain outstanding; OpenAI rejected audio calls because its API account had no remaining credits.** Synthetic fixtures and mocked tests are labeled separately from live observations.
 
 ## Start from a clean checkout
 

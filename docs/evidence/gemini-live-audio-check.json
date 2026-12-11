@@ -1,0 +1,52 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.8-live",
+  "input": "Locally synthesized voice; no personal microphone audio",
+  "input_bytes": 135850,
+  "output_audio_bytes": 371522,
+  "transcripts": [
+    {
+      "role": "user",
+      "text": "What is my simulated account balance? Please answer briefly."
+    },
+    {
+      "role": "assistant",
+      "text": "Your simulated account "
+    },
+    {
+      "role": "assistant",
+      "text": "balance is"
+    },
+    {
+      "role": "assistant",
+      "text": " 10,000 in cash,"
+    },
+    {
+      "role": "assistant",
+      "text": " with a total equity"
+    },
+    {
+      "role": "assistant",
+      "text": " of 10,000.0."
+    },
+    {
+      "role": "assistant",
+      "text": " The market"
+    },
+    {
+      "role": "assistant",
+      "text": " data is current."
+    }
+  ],
+  "events": [
+    {
+      "type": "turn_complete"
+    }
+  ],
+  "setup": {
+    "type": "ready",
+    "provider": "gemini",
+    "model": "gemini-3.8-live"
+  },
+  "success": true
+}
