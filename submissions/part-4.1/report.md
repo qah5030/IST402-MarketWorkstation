@@ -1,10 +1,10 @@
 # IST 402 — Assignment 4.1: Market Data and the Dashboard
 
 Repository: [https://github.com/qah5030/IST402-MarketWorkstation](https://github.com/qah5030/IST402-MarketWorkstation)  
-Assessed implementation commit: [`478a5ae2ffd715ca1912d59152fa79dd223ae48b`](https://github.com/qah5030/IST402-MarketWorkstation/commit/478a5ae2ffd715ca1912d59152fa79dd223ae48b)  
-This is a cumulative application. Supporting evidence and videos are linked on the repository's current main branch. The repository is private; instructor access must be confirmed before submission.
+Assessed implementation commit: [`a1deac7a999e5cb01af55d5722f96de035cc7cab`](https://github.com/qah5030/IST402-MarketWorkstation/commit/a1deac7a999e5cb01af55d5722f96de035cc7cab)  
+This is a cumulative application. Supporting evidence and videos are linked on the repository's current main branch. The repository is public for grader access.
 
-Demonstration: [Part 4.1 captioned browser video, about 38 seconds](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/videos/part-4.1.webm).
+Demonstration: [Part 4.1 captioned browser video, about 38 seconds](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/videos/part-4.1-demo.mp4).
 
 ## Completed work
 
@@ -22,7 +22,7 @@ Recorded replay rebuilds a separate in-memory database from a prefix of raw obse
 
 ## Verification and process
 
-The cumulative backend suite passed 23 tests; the Vue production build and three browser checks passed. Tests cover duplicate messages, revisions, late timestamps, volume baselines, incomplete candles, database reopening, receipt-order replay and a duplicate-write-lock regression. The live evidence includes real observation identities and both timestamp types.
+The cumulative backend suite passed 33 tests; the Vue production build and six browser checks passed. Tests cover duplicate messages, revisions, late timestamps, volume baselines, incomplete candles, database reopening, receipt-order replay and a duplicate-write-lock regression. The live evidence includes real observation identities and both timestamp types.
 
 Two failures led to changes. Python initially had no usable default CA path, so the backend was configured to use certifi while retaining certificate verification. The disconnect browser test also showed that cancelling the Yahoo client could lead to a reconnect. A feed-generation check now prevents an obsolete client from updating or restarting the feed. A duplicate INSERT early return was also corrected to release its SQLite transaction.
 
@@ -32,4 +32,4 @@ Yahoo availability, gaps and timing are outside the application's control. Obser
 
 Supporting documents: [README/startup](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/README.md), [schema and data flow](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/DESIGN.md), [verification](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/VERIFICATION.md), [curated process log](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/EVIDENCE-LOG.md), [live observations](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/evidence/yahoo-observations.json), [AI disclosure](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/AI-USE.md).
 
-Clean-source and cloud verification: [23 backend tests, production build and passed GitHub Actions](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/CLEAN-CHECKOUT.md).
+Earlier clean-source and cloud verification (historical checkpoint): [clean checkout and GitHub Actions evidence](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/CLEAN-CHECKOUT.md).

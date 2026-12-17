@@ -1,12 +1,12 @@
 # IST 402 — Assignment 4.3: AI-Assisted Automated Trading and Interaction
 
 Repository: [https://github.com/qah5030/IST402-MarketWorkstation](https://github.com/qah5030/IST402-MarketWorkstation)  
-Assessed implementation commit: [`478a5ae2ffd715ca1912d59152fa79dd223ae48b`](https://github.com/qah5030/IST402-MarketWorkstation/commit/478a5ae2ffd715ca1912d59152fa79dd223ae48b)  
-This is a cumulative application. Supporting evidence and videos are linked on the repository's current main branch. The repository is private; instructor access must be confirmed before submission.
+Assessed implementation commit: [`a1deac7a999e5cb01af55d5722f96de035cc7cab`](https://github.com/qah5030/IST402-MarketWorkstation/commit/a1deac7a999e5cb01af55d5722f96de035cc7cab)  
+This is a cumulative application. Supporting evidence and videos are linked on the repository's current main branch. The repository is public for grader access.
 
-Demonstration/process screencast: [Part 4.3 captioned browser video, about 37 seconds](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/videos/part-4.3.webm).
+Demonstration/process screencast: [Part 4.3 recorded demo, about 35 seconds](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/videos/part-4.3-demo.mp4).
 
-**Outstanding requirement:** the real-time audio integration is implemented, but no OpenAI API key was available. Two-way live speech has not been demonstrated. This part is not fully complete against the assignment requirements.
+The final recording shows real text/vision responses, a checked automatic hold, and Gemini Live speech input/output. Narration and microphone input are synthesized and labeled; the returned Gemini voice is actual provider output. No personal microphone/speaker rehearsal is claimed.
 
 ## Completed integrations
 
@@ -20,13 +20,13 @@ The chatbot receives live workstation context and explains observations and simu
 
 The live text, decision and vision requests returned HTTP 200 in the recorded walkthrough. The automatic bot returned a checked hold, skipped execution and preserved $10,000 cash with no position. This is evidence of that hold path, not a claim that a live AI buy was filled. Deterministic mocked tests separately verify that a matching valid buy can fill once, repeated processing skips, mismatched actions skip and malformed responses do not change the account.
 
-The backend suite passed 23 tests, the production build passed and three browser checks passed. They cover unavailable providers, stale input, invalid response schemas, execution idempotency and audio configuration failure. Mocked checks and live-provider observations are identified separately in the evidence log.
+The backend suite passed 33 tests, the production build passed and six browser checks passed. They cover unavailable providers, stale input, invalid response schemas, execution idempotency and audio configuration failure. Mocked checks and live-provider observations are identified separately in the evidence log.
 
-## Audio implementation and remaining gap
+## Verified Gemini audio integration
 
-The backend creates a short-lived OpenAI session secret without exposing the server key. The browser uses WebRTC to send microphone audio and play returned speech. Transcript and error events are handled; disconnection releases microphone tracks and connection resources. The audio assistant receives a context snapshot and cannot place orders.
+The backend relays PCM audio through Gemini Live without exposing the server key. The recorded check sent a synthesized 16 kHz PCM question through the browser capture boundary and received 241,920 bytes of genuine Gemini PCM audio, with a completed turn and transcript. The question asked for the simulated account balance; the model answered $10,000. This verifies a provider round trip using synthetic input, not a physical device test.
 
-With no OpenAI key configured, the demonstrated result is a clear HTTP 503 configuration error and disconnected state. The recording does not claim this error satisfies the required live audio demonstration. A real key, successful two-way session and replacement evidence/video are still required.
+The final demo also shows successful HTTP 200 chat and chart-vision requests and a fresh checked automatic hold. No real order was placed; the account remained $10,000. Repeatable transport/worklet tests use mocks and are distinct from these live calls. Three PCM/worklet tests passed. OpenAI remains an optional paid provider; its earlier live request failed for exhausted credit, so the working demonstration uses Gemini.
 
 ## Process revision and model limitations
 
@@ -36,8 +36,10 @@ One relevant generated-code decision is the post-response revision check: the mo
 
 ## Submission status
 
-The repository, source documentation, redacted evidence, disclosure and separate report/video are prepared. Live audio, instructor access, Canvas submission and the student's in-class presentation remain outstanding. The student must review the code and be able to explain the application personally.
+The repository, source documentation, redacted evidence, disclosure and separate report/video are prepared. Personal microphone/speaker rehearsal, Canvas submission and the student's in-class presentation remain user actions; no completion is claimed for them. The student must review the code and be able to explain the application personally.
 
 Supporting documents: [system design](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/DESIGN.md), [verification](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/VERIFICATION.md), [process evidence](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/EVIDENCE-LOG.md), [live request results](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/evidence/part-4.3-requests.json), [automatic bot outcome](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/evidence/automatic-bot.json), [observed AI limitations](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/AI-LIMITATIONS.md), [tool/model disclosure](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/AI-USE.md), [recording/presentation guide](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/RECORDING-GUIDE.md).
 
-Clean-source and cloud verification: [23 backend tests, production build and passed GitHub Actions](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/CLEAN-CHECKOUT.md).
+Earlier clean-source and cloud verification (historical checkpoint): [clean checkout and GitHub Actions evidence](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/CLEAN-CHECKOUT.md).
+
+Updated evidence: [final recorded results](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/evidence/final-demo-results.json). Videos shorten provider waits and preserve the spoken question and reply. The demo is AI-assisted, not represented as the student speaking.

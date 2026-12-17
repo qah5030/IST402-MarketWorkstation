@@ -1,10 +1,10 @@
 # IST 402 — Assignment 4.2: Indicators, Simulated Trading, and Backtesting
 
 Repository: [https://github.com/qah5030/IST402-MarketWorkstation](https://github.com/qah5030/IST402-MarketWorkstation)  
-Assessed implementation commit: [`478a5ae2ffd715ca1912d59152fa79dd223ae48b`](https://github.com/qah5030/IST402-MarketWorkstation/commit/478a5ae2ffd715ca1912d59152fa79dd223ae48b)  
-This is a cumulative application. Supporting evidence and videos are linked on the repository's current main branch. The repository is private; instructor access must be confirmed before submission.
+Assessed implementation commit: [`a1deac7a999e5cb01af55d5722f96de035cc7cab`](https://github.com/qah5030/IST402-MarketWorkstation/commit/a1deac7a999e5cb01af55d5722f96de035cc7cab)  
+This is a cumulative application. Supporting evidence and videos are linked on the repository's current main branch. The repository is public for grader access.
 
-Demonstration: [Part 4.2 captioned browser video, about 38 seconds](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/videos/part-4.2.webm).
+Demonstration: [Part 4.2 captioned browser video, about 37 seconds](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/videos/part-4.2-demo.mp4).
 
 ## Completed work
 
@@ -22,9 +22,9 @@ Backtesting stores a close-time signal as pending and fills it at the next compl
 
 Pandas rolling means provide an independent numerical reference for both SMAs. Crossover results are derived separately from those reference series. Every incremental prefix matches the corresponding batch result. Tests also confirm that an extreme price on an unfinished candle cannot trigger a strategy action, and that extending the historical input does not change earlier simulated orders.
 
-The synthetic fixture produced about $10,028.79 final equity, 0.29% return and 0.05% maximum drawdown. Its six orders include one rejected sell from the initially empty account. This fixture is deliberately artificial and tests behavior rather than market profitability. The captured Yahoo historical sample produced -0.1247% return, 0.1288% maximum drawdown and 12 orders. Those values describe only the captured sample and assumptions.
+The synthetic fixture produced about $10,028.79 final equity, 0.29% return and 0.05% maximum drawdown. Its six orders include one rejected sell from the initially empty account. This fixture is deliberately artificial and tests behavior rather than market profitability. The stored Yahoo historical sample used in the refreshed video produced $9,963.08 final equity from $10,000, with 32 recorded orders. Those values describe only the captured sample and assumptions.
 
-The cumulative suite passed 23 backend tests, three browser checks and the production build. GitHub Actions runs automated verification on pushes and pull requests. The cloud result and clean-source reproduction evidence are linked separately; the existence of a workflow alone is not evidence that it passed.
+The cumulative suite passed 33 backend tests, six browser checks and the production build. GitHub Actions runs automated verification on pushes and pull requests. The cloud result and clean-source reproduction evidence are linked separately; the existence of a workflow alone is not evidence that it passed.
 
 ## Interpretation and limitations
 
@@ -32,4 +32,4 @@ The backtest uses corrected vendor history and one currently available instrumen
 
 Supporting documents: [strategy/accounting design](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/DESIGN.md), [verification](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/VERIFICATION.md), [historical result JSON](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/evidence/historical-backtest.json), [tests](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/tests/test_core.py), [GitHub Actions](https://github.com/qah5030/IST402-MarketWorkstation/actions), [process log](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/EVIDENCE-LOG.md), [AI disclosure](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/AI-USE.md).
 
-Clean-source and cloud verification: [23 backend tests, production build and passed GitHub Actions](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/CLEAN-CHECKOUT.md).
+Earlier clean-source and cloud verification (historical checkpoint): [clean checkout and GitHub Actions evidence](https://github.com/qah5030/IST402-MarketWorkstation/blob/main/docs/CLEAN-CHECKOUT.md).
