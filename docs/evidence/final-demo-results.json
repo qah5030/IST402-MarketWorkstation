@@ -1,0 +1,1328 @@
+{
+  "4.1": {
+    "video": {
+      "part": "4.1",
+      "duration_seconds": 37,
+      "raw_duration_seconds": 111.719,
+      "clips": [
+        [
+          0,
+          14.75
+        ],
+        [
+          95.957,
+          102.957
+        ],
+        [
+          102.957,
+          111.719
+        ]
+      ],
+      "narration": "synthesized narration",
+      "provider_audio_bytes": 0,
+      "file": "part-4.1-demo.mp4"
+    },
+    "requests": [
+      {
+        "path": "/api/observations",
+        "status": 200,
+        "body": {
+          "count": 1288,
+          "recent": [
+            {
+              "id": "2cd0fe92beef04f5046ad909023f57662f6e63b0d6879a11acb398116f44a64a",
+              "symbol": "BTC-USD",
+              "source": "Yahoo Finance",
+              "source_time": 1796961845,
+              "received_time": 1796961847.431443,
+              "price": 46604.4,
+              "day_volume": 29933152256
+            },
+            {
+              "id": "fa03ada7ea77add7f59e388f624a10d5a9968adf89f6cd707bb83b87063ab561",
+              "symbol": "BTC-USD",
+              "source": "Yahoo Finance",
+              "source_time": 1796961840,
+              "received_time": 1796961842.4218829,
+              "price": 46659.54,
+              "day_volume": 29676058624
+            },
+            {
+              "id": "b4c67466c692895ed0a27610f9972abfea0810e2dc6318e767d15aaafcb74556",
+              "symbol": "BTC-USD",
+              "source": "Yahoo Finance",
+              "source_time": 1796961836,
+              "received_time": 1796961837.3918452,
+              "price": 46654.71,
+              "day_volume": 29676058624
+            }
+          ]
+        }
+      },
+      {
+        "path": "/api/feed/pause",
+        "status": 200,
+        "body": {
+          "status": "unavailable (test disconnect)",
+          "source": "Yahoo Finance",
+          "symbol": "BTC-USD",
+          "last_received": 1796961847.432356,
+          "last_source": 1796961845,
+          "error": "Intentionally paused by user"
+        }
+      },
+      {
+        "path": "/api/feed/resume",
+        "status": 200,
+        "body": {
+          "status": "unavailable (test disconnect)",
+          "source": "Yahoo Finance",
+          "symbol": "BTC-USD",
+          "last_received": 1796961847.432356,
+          "last_source": 1796961845,
+          "error": "Intentionally paused by user"
+        }
+      }
+    ]
+  },
+  "4.2": {
+    "video": {
+      "part": "4.2",
+      "duration_seconds": 37.167,
+      "raw_duration_seconds": 37.167,
+      "clips": [
+        [
+          0,
+          37.167
+        ]
+      ],
+      "narration": "synthesized narration",
+      "provider_audio_bytes": 0,
+      "file": "part-4.2-demo.mp4"
+    },
+    "requests": [
+      {
+        "path": "/api/backtest",
+        "status": 200,
+        "body": {
+          "initial": 10000,
+          "cash": 9917.414282219725,
+          "quantity": 1,
+          "cost": 99.68989089545668,
+          "realized": 17.10417311518107,
+          "unrealized": 11.681640064326729,
+          "equity": 10028.785813179507,
+          "orders": [
+            {
+              "action": "sell",
+              "quantity": 0,
+              "price": 104.9995098110037,
+              "time": 1736169840,
+              "fee": 1,
+              "status": "rejected: no position",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 1,
+              "price": 95.92918788016942,
+              "time": 1736171460,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 1,
+              "price": 106.79736464475359,
+              "time": 1736173200,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 1,
+              "price": 97.6603368743511,
+              "time": 1736174880,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 1,
+              "price": 107.89633322494801,
+              "time": 1736176620,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 1,
+              "price": 98.68989089545668,
+              "time": 1736178240,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            }
+          ],
+          "return_pct": 0.28785813179508235,
+          "max_drawdown_pct": 0.04552015709096553,
+          "curve": [
+            {
+              "time": 1736168400,
+              "equity": 10000
+            },
+            {
+              "time": 1736168460,
+              "equity": 10000
+            },
+            {
+              "time": 1736168520,
+              "equity": 10000
+            },
+            {
+              "time": 1736168580,
+              "equity": 10000
+            },
+            {
+              "time": 1736168640,
+              "equity": 10000
+            },
+            {
+              "time": 1736168700,
+              "equity": 10000
+            },
+            {
+              "time": 1736168760,
+              "equity": 10000
+            },
+            {
+              "time": 1736168820,
+              "equity": 10000
+            },
+            {
+              "time": 1736168880,
+              "equity": 10000
+            },
+            {
+              "time": 1736168940,
+              "equity": 10000
+            },
+            {
+              "time": 1736169000,
+              "equity": 10000
+            },
+            {
+              "time": 1736169060,
+              "equity": 10000
+            },
+            {
+              "time": 1736169120,
+              "equity": 10000
+            },
+            {
+              "time": 1736169180,
+              "equity": 10000
+            },
+            {
+              "time": 1736169240,
+              "equity": 10000
+            },
+            {
+              "time": 1736169300,
+              "equity": 10000
+            },
+            {
+              "time": 1736169360,
+              "equity": 10000
+            },
+            {
+              "time": 1736169420,
+              "equity": 10000
+            },
+            {
+              "time": 1736169480,
+              "equity": 10000
+            },
+            {
+              "time": 1736169540,
+              "equity": 10000
+            },
+            {
+              "time": 1736169600,
+              "equity": 10000
+            },
+            {
+              "time": 1736169660,
+              "equity": 10000
+            },
+            {
+              "time": 1736169720,
+              "equity": 10000
+            },
+            {
+              "time": 1736169780,
+              "equity": 10000
+            },
+            {
+              "time": 1736169840,
+              "equity": 10000
+            },
+            {
+              "time": 1736169900,
+              "equity": 10000
+            },
+            {
+              "time": 1736169960,
+              "equity": 10000
+            },
+            {
+              "time": 1736170020,
+              "equity": 10000
+            },
+            {
+              "time": 1736170080,
+              "equity": 10000
+            },
+            {
+              "time": 1736170140,
+              "equity": 10000
+            },
+            {
+              "time": 1736170200,
+              "equity": 10000
+            },
+            {
+              "time": 1736170260,
+              "equity": 10000
+            },
+            {
+              "time": 1736170320,
+              "equity": 10000
+            },
+            {
+              "time": 1736170380,
+              "equity": 10000
+            },
+            {
+              "time": 1736170440,
+              "equity": 10000
+            },
+            {
+              "time": 1736170500,
+              "equity": 10000
+            },
+            {
+              "time": 1736170560,
+              "equity": 10000
+            },
+            {
+              "time": 1736170620,
+              "equity": 10000
+            },
+            {
+              "time": 1736170680,
+              "equity": 10000
+            },
+            {
+              "time": 1736170740,
+              "equity": 10000
+            },
+            {
+              "time": 1736170800,
+              "equity": 10000
+            },
+            {
+              "time": 1736170860,
+              "equity": 10000
+            },
+            {
+              "time": 1736170920,
+              "equity": 10000
+            },
+            {
+              "time": 1736170980,
+              "equity": 10000
+            },
+            {
+              "time": 1736171040,
+              "equity": 10000
+            },
+            {
+              "time": 1736171100,
+              "equity": 10000
+            },
+            {
+              "time": 1736171160,
+              "equity": 10000
+            },
+            {
+              "time": 1736171220,
+              "equity": 10000
+            },
+            {
+              "time": 1736171280,
+              "equity": 10000
+            },
+            {
+              "time": 1736171340,
+              "equity": 10000
+            },
+            {
+              "time": 1736171400,
+              "equity": 10000
+            },
+            {
+              "time": 1736171460,
+              "equity": 9999.720226185877
+            },
+            {
+              "time": 1736171520,
+              "equity": 10000.497499644081
+            },
+            {
+              "time": 1736171580,
+              "equity": 10001.322542598902
+            },
+            {
+              "time": 1736171640,
+              "equity": 10002.18548813424
+            },
+            {
+              "time": 1736171700,
+              "equity": 10003.076001882117
+            },
+            {
+              "time": 1736171760,
+              "equity": 10003.983409476263
+            },
+            {
+              "time": 1736171820,
+              "equity": 10004.89682819889
+            },
+            {
+              "time": 1736171880,
+              "equity": 10005.805301197059
+            },
+            {
+              "time": 1736171940,
+              "equity": 10006.697932613377
+            },
+            {
+              "time": 1736172000,
+              "equity": 10007.564021964401
+            },
+            {
+              "time": 1736172060,
+              "equity": 10008.39319610953
+            },
+            {
+              "time": 1736172120,
+              "equity": 10009.175537182764
+            },
+            {
+              "time": 1736172180,
+              "equity": 10009.901704909582
+            },
+            {
+              "time": 1736172240,
+              "equity": 10010.563051800382
+            },
+            {
+              "time": 1736172300,
+              "equity": 10011.151729799829
+            },
+            {
+              "time": 1736172360,
+              "equity": 10011.660787076782
+            },
+            {
+              "time": 1736172420,
+              "equity": 10012.08425376111
+            },
+            {
+              "time": 1736172480,
+              "equity": 10012.41721557
+            },
+            {
+              "time": 1736172540,
+              "equity": 10012.655874415723
+            },
+            {
+              "time": 1736172600,
+              "equity": 10012.797595247383
+            },
+            {
+              "time": 1736172660,
+              "equity": 10012.840938548956
+            },
+            {
+              "time": 1736172720,
+              "equity": 10012.785678092818
+            },
+            {
+              "time": 1736172780,
+              "equity": 10012.632803729804
+            },
+            {
+              "time": 1736172840,
+              "equity": 10012.384509181395
+            },
+            {
+              "time": 1736172900,
+              "equity": 10012.044164984589
+            },
+            {
+              "time": 1736172960,
+              "equity": 10011.616276923125
+            },
+            {
+              "time": 1736173020,
+              "equity": 10011.106430457734
+            },
+            {
+              "time": 1736173080,
+              "equity": 10010.521221840736
+            },
+            {
+              "time": 1736173140,
+              "equity": 10009.868176764585
+            },
+            {
+              "time": 1736173200,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736173260,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736173320,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736173380,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736173440,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736173500,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736173560,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736173620,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736173680,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736173740,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736173800,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736173860,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736173920,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736173980,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174040,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174100,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174160,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174220,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174280,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174340,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174400,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174460,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174520,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174580,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174640,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174700,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174760,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174820,
+              "equity": 10008.868176764585
+            },
+            {
+              "time": 1736174880,
+              "equity": 10008.61525654623
+            },
+            {
+              "time": 1736174940,
+              "equity": 10009.41527668495
+            },
+            {
+              "time": 1736175000,
+              "equity": 10010.258678870607
+            },
+            {
+              "time": 1736175060,
+              "equity": 10011.135369763024
+            },
+            {
+              "time": 1736175120,
+              "equity": 10012.03484547297
+            },
+            {
+              "time": 1736175180,
+              "equity": 10012.946321106447
+            },
+            {
+              "time": 1736175240,
+              "equity": 10013.858863774607
+            },
+            {
+              "time": 1736175300,
+              "equity": 10014.76152742888
+            },
+            {
+              "time": 1736175360,
+              "equity": 10015.643487858408
+            },
+            {
+              "time": 1736175420,
+              "equity": 10016.494176184848
+            },
+            {
+              "time": 1736175480,
+              "equity": 10017.303409208169
+            },
+            {
+              "time": 1736175540,
+              "equity": 10018.06151499589
+            },
+            {
+              "time": 1736175600,
+              "equity": 10018.75945216685
+            },
+            {
+              "time": 1736175660,
+              "equity": 10019.388921398413
+            },
+            {
+              "time": 1736175720,
+              "equity": 10019.942467781866
+            },
+            {
+              "time": 1736175780,
+              "equity": 10020.413572763691
+            },
+            {
+              "time": 1736175840,
+              "equity": 10020.796734538764
+            },
+            {
+              "time": 1736175900,
+              "equity": 10021.087535904031
+            },
+            {
+              "time": 1736175960,
+              "equity": 10021.282698735793
+            },
+            {
+              "time": 1736176020,
+              "equity": 10021.38012441875
+            },
+            {
+              "time": 1736176080,
+              "equity": 10021.378919728197
+            },
+            {
+              "time": 1736176140,
+              "equity": 10021.279407846127
+            },
+            {
+              "time": 1736176200,
+              "equity": 10021.08312437546
+            },
+            {
+              "time": 1736176260,
+              "equity": 10020.79279840146
+            },
+            {
+              "time": 1736176320,
+              "equity": 10020.412318833978
+            },
+            {
+              "time": 1736176380,
+              "equity": 10019.946686445597
+            },
+            {
+              "time": 1736176440,
+              "equity": 10019.401952197182
+            },
+            {
+              "time": 1736176500,
+              "equity": 10018.78514261149
+            },
+            {
+              "time": 1736176560,
+              "equity": 10018.104173115182
+            },
+            {
+              "time": 1736176620,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736176680,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736176740,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736176800,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736176860,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736176920,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736176980,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177040,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177100,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177160,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177220,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177280,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177340,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177400,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177460,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177520,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177580,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177640,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177700,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177760,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177820,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177880,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736177940,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736178000,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736178060,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736178120,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736178180,
+              "equity": 10017.104173115182
+            },
+            {
+              "time": 1736178240,
+              "equity": 10016.818376443432
+            },
+            {
+              "time": 1736178300,
+              "equity": 10017.590494297427
+            },
+            {
+              "time": 1736178360,
+              "equity": 10018.411312485428
+            },
+            {
+              "time": 1736178420,
+              "equity": 10019.27101619532
+            },
+            {
+              "time": 1736178480,
+              "equity": 10020.1593110405
+            },
+            {
+              "time": 1736178540,
+              "equity": 10021.065550020383
+            },
+            {
+              "time": 1736178600,
+              "equity": 10021.978864829684
+            },
+            {
+              "time": 1736178660,
+              "equity": 10022.888299897028
+            },
+            {
+              "time": 1736178720,
+              "equity": 10023.782947499834
+            },
+            {
+              "time": 1736178780,
+              "equity": 10024.65208228907
+            },
+            {
+              "time": 1736178840,
+              "equity": 10025.485293564796
+            },
+            {
+              "time": 1736178900,
+              "equity": 10026.272613671148
+            },
+            {
+              "time": 1736178960,
+              "equity": 10027.004640927275
+            },
+            {
+              "time": 1736179020,
+              "equity": 10027.672655578102
+            },
+            {
+              "time": 1736179080,
+              "equity": 10028.26872733492
+            },
+            {
+              "time": 1736179140,
+              "equity": 10028.785813179507
+            }
+          ],
+          "pending": null,
+          "assumptions": "Long only; buy 1 units; sell entire position; next-bar open; $1 per fill; no slippage; unfilled last signal."
+        }
+      },
+      {
+        "path": "/api/historical-backtest",
+        "status": 200,
+        "body": {
+          "initial": 10000,
+          "cash": 9496.350898437497,
+          "quantity": 0.01,
+          "cost": 46708.671875,
+          "realized": -36.5623828125,
+          "unrealized": -0.356015625,
+          "equity": 9963.081601562497,
+          "orders": [
+            {
+              "action": "sell",
+              "quantity": 0,
+              "price": 47359.01171875,
+              "time": 1796776440,
+              "fee": 1,
+              "status": "rejected: no position",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 47467.87890625,
+              "time": 1796776860,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 47430.2890625,
+              "time": 1796777760,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 47380.55078125,
+              "time": 1796778840,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 47353.55078125,
+              "time": 1796779440,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 47436.609375,
+              "time": 1796780160,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 47386.76171875,
+              "time": 1796780460,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 47443.7890625,
+              "time": 1796780700,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 47544.26171875,
+              "time": 1796782140,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 47184.5,
+              "time": 1796784540,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 47060.55859375,
+              "time": 1796785080,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 47078.390625,
+              "time": 1796786100,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 46924.51953125,
+              "time": 1796947320,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 46880.08984375,
+              "time": 1796948280,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 46800,
+              "time": 1796948520,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 46817.8203125,
+              "time": 1796949120,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 46779.7890625,
+              "time": 1796949180,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 46914.21875,
+              "time": 1796949420,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 47285.44140625,
+              "time": 1796951400,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 47365.859375,
+              "time": 1796951880,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 47179.46875,
+              "time": 1796952300,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 47193.7109375,
+              "time": 1796953260,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 47177.421875,
+              "time": 1796953440,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 47229.30859375,
+              "time": 1796954220,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 46986.2890625,
+              "time": 1796954760,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 47078.46875,
+              "time": 1796955540,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 46876.921875,
+              "time": 1796956440,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 46580.890625,
+              "time": 1796958720,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 46498.171875,
+              "time": 1796958840,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 46536.80859375,
+              "time": 1796959380,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "sell",
+              "quantity": 0.01,
+              "price": 46649.2109375,
+              "time": 1796960640,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            },
+            {
+              "action": "buy",
+              "quantity": 0.01,
+              "price": 46608.671875,
+              "time": 1796961600,
+              "fee": 1,
+              "status": "filled",
+              "reason": "SMA crossover"
+            }
+          ],
+          "return_pct": -0.3691839843750322,
+          "max_drawdown_pct": 0.37592187500004004,
+          "pending": null,
+          "assumptions": "Long only; buy 0.01 units; sell entire position; next-bar open; $1 per fill; no slippage; unfilled last signal."
+        }
+      }
+    ]
+  },
+  "4.3": {
+    "video": {
+      "part": "4.3",
+      "duration_seconds": 34.58431249999999,
+      "raw_duration_seconds": 47.592,
+      "clips": [
+        [
+          6.156,
+          7.156
+        ],
+        [
+          12.088999999999999,
+          17.089
+        ],
+        [
+          17.089,
+          18.089
+        ],
+        [
+          19.231,
+          24.231
+        ],
+        [
+          24.231,
+          29.209
+        ],
+        [
+          29.209,
+          35.3183125
+        ],
+        [
+          35.853,
+          41.842999999999996
+        ],
+        [
+          41.973,
+          42.973
+        ],
+        [
+          42.973,
+          47.48
+        ]
+      ],
+      "narration": "synthesized question plus actual Gemini provider audio",
+      "provider_audio_bytes": 241920,
+      "file": "part-4.3-demo.mp4"
+    },
+    "requests": [
+      {
+        "path": "/api/chat",
+        "status": 200,
+        "body": {
+          "reply": "The simulated account holds $10,000 in cash with no open positions, and the latest completed bar signal is \"hold.\"",
+          "live_provider": true
+        }
+      },
+      {
+        "path": "/api/bot/start",
+        "status": 200,
+        "body": {
+          "enabled": true,
+          "last_bar": 1796961900,
+          "last_result": {
+            "action": "skipped",
+            "reason": "Fresh live data and a completed candle are required for AI trading."
+          }
+        }
+      },
+      {
+        "path": "/api/bot/stop",
+        "status": 200,
+        "body": {
+          "enabled": false,
+          "last_bar": 1796962380,
+          "last_result": {
+            "decision": {
+              "action": "hold",
+              "explanation": "No completed SMA crossover is present. The most recent bar is incomplete and provisional; the last completed bar shows fast SMA above slow SMA with a hold signal."
+            },
+            "signal": "hold",
+            "order": null,
+            "reason": "Skipped: hold, crossover mismatch, changed candle, stale feed, or previously processed candle",
+            "live_provider": true,
+            "account": {
+              "initial": 10000,
+              "cash": 10000,
+              "quantity": 0,
+              "cost": 0,
+              "realized": 0,
+              "unrealized": 0,
+              "equity": 10000,
+              "orders": []
+            }
+          }
+        }
+      },
+      {
+        "path": "/api/vision",
+        "status": 200,
+        "body": {
+          "reply": "The chart displays a price line with two moving averages, showing a sharp spike around 10:00 followed by a decline, with current values near 46888.79 and 46743.92.",
+          "live_provider": true,
+          "image_sent": true
+        }
+      },
+      {
+        "path": "/api/audio/config",
+        "status": 200,
+        "body": {
+          "default_provider": "gemini",
+          "gemini_configured": true,
+          "openai_configured": true,
+          "gemini_model": "gemini-3.8-live"
+        }
+      }
+    ],
+    "audio_input": "Synthesized PCM injected at capture boundary",
+    "provider_audio_bytes": 241920,
+    "live_audio_turn_completed": true
+  }
+}

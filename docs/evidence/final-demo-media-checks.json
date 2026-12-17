@@ -1,0 +1,20 @@
+[
+  {
+    "part": "4.1",
+    "duration": "00:00:37.00",
+    "audio_peak_db": "-0.651487",
+    "audio_rms_db": "-20.015276"
+  },
+  {
+    "part": "4.2",
+    "duration": "00:00:37.20",
+    "audio_peak_db": "-1.148785",
+    "audio_rms_db": "-19.187965"
+  },
+  {
+    "part": "4.3",
+    "duration": "00:00:34.62",
+    "audio_peak_db": "-1.504149",
+    "audio_rms_db": "-23.124586"
+  }
+]

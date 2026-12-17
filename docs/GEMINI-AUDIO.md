@@ -21,7 +21,7 @@ Gemini responses provide PCM audio, transcriptions and interruption notification
 - Browser checks distinguish optional OpenAI errors from default Gemini errors, prove no automatic paid fallback, and exercise mocked capture chunks through the PCM transport with mocked provider audio/transcript output.
 - PCM checks verify signed little-endian encoding, clipping, resampling of a known waveform, and exact capture-worklet batching. The headless browser did not provide a reliable real-time audio render clock, so capture processing and transport wiring were tested separately rather than claiming a successful hardware microphone capture.
 - The build passes. These checks are not evidence of a successful live Gemini service call or a real user's two-way spoken conversation.
-- A Gemini key is now configured locally. A real Gemini Live session successfully transcribed locally synthesized speech and returned spoken PCM audio plus an account-grounded transcript. This verifies actual provider input/output through the backend relay, not a physical browser microphone or speaker. The user still needs to confirm the browser conversation and record it before the Part 4.3 report/video is refreshed.
+- A Gemini key is now configured locally. A real Gemini Live session successfully transcribed locally synthesized speech and returned spoken PCM audio plus an account-grounded transcript. This verifies actual provider input/output through the backend relay, not a physical browser microphone or speaker. A refreshed Part 4.3 MP4 now captures labeled synthetic input and real provider output. The student should still rehearse their physical microphone and speakers before a live presentation.
 
 ## References
 
@@ -34,3 +34,7 @@ Latest local checks: **33 backend tests, 6 browser checks, 3 PCM/worklet checks,
 ## Live-provider result — December 10, 2026
 
 The synthetic question was “What is my simulated account balance? Please answer briefly.” Gemini transcribed it correctly and returned 371,522 bytes of audio, an assistant transcript reporting $10,000 cash/equity, and turn completion. No personal microphone audio or API key was saved in the evidence. See [live check](evidence/gemini-live-audio-check.json).
+
+## Refreshed recorded demonstration
+
+The new Part 4.3 MP4 shows a live Gemini browser-relay session using clearly labeled synthesized capture input. Gemini returned 241,920 bytes of PCM audio and completed its turn. The exported soundtrack mixes the synthesized question with the actual returned Gemini samples. Provider waits are shortened, while the question and response are preserved. This is a live API demonstration, not evidence that the student’s physical microphone/speaker has been tested. The current report and MP4 identify that boundary.

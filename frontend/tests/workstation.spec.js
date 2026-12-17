@@ -82,7 +82,7 @@ test('Gemini routes mocked capture PCM, receives audio/transcript and disconnect
  await expect(page.locator('.audio-row')).toContainText('Connected · Gemini');
  await expect(page.getByText('Live audio transcript',{exact:true})).toBeVisible();
  await page.getByText('Live audio transcript',{exact:true}).click();
- await expect(page.locator('.assistant details pre')).toContainText('Mocked account explanation');
+ await expect(page.locator('.assistant details').filter({hasText:'Live audio transcript'}).locator('pre')).toContainText('Mocked account explanation');
  expect(chunks).toBeGreaterThan(0);
  await page.getByRole('button',{name:'Disconnect',exact:true}).click();
  await expect(page.locator('.audio-row')).toContainText('Disconnected');

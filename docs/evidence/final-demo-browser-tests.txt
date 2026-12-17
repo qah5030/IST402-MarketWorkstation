@@ -1,0 +1,11 @@
+
+Running 6 tests using 1 worker
+
+  ✓  1 tests/workstation.spec.js:2:1 › fixture backtest shows signals, performance and fills (1.6s)
+  ✓  2 tests/workstation.spec.js:13:1 › feed interruption and recovery is visible (2.8s)
+  ✓  3 tests/workstation.spec.js:22:1 › missing audio provider fails without claiming a live session (mocked) (488ms)
+  ✓  4 tests/workstation.spec.js:29:1 › audio quota error is visible beside the controls and releases resources (mocked) (755ms)
+  ✓  5 tests/workstation.spec.js:48:1 › Gemini is default and missing key does not fall back to paid OpenAI (mocked) (531ms)
+  ✓  6 tests/workstation.spec.js:59:1 › Gemini routes mocked capture PCM, receives audio/transcript and disconnects (mocked) (566ms)
+
+  6 passed (7.4s)

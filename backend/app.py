@@ -189,7 +189,7 @@ async def ask(messages,json_mode=False):
     router=os.getenv('OPENROUTER_API_KEY'); key=router or os.getenv('OPENAI_API_KEY')
     if not key: raise HTTPException(503,'AI service is not configured. No mock response was substituted.')
     url='https://openrouter.ai/api/v1/chat/completions' if router else 'https://api.openai.com/v1/chat/completions'
-    model=os.getenv('MODEL_ID','openai/gpt-4o-mini' if router else 'gpt-4o-mini')
+    model=os.getenv('MODEL_ID','nvidia/nemotron-3.5-super-vl:free' if router else 'gpt-4o-mini')
     payload={'model':model,'messages':messages,'max_tokens':1600,'temperature':0}
     if router: payload['reasoning']={'enabled':False}
     if json_mode: payload['response_format']={'type':'json_object'}
